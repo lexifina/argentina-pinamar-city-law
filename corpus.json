@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/pinamar/acts",
+ "path": "argentina/buenos-aires/pinamar/acts",
+ "acts": 204,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Pinamar (SIBOM)",
+ "name": "Pinamar",
+ "code": "AR-B-PINAMAR",
+ "language": "es",
+ "coverage": "204 acts, 204 dated versions from 2017-05-31 to 2026-08-15; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-05-31",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Pinamar (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
